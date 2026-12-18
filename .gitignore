@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build outputs (if you add a build process)
+dist/
+build/
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# Browser cache
+.cache/
+.browserslistrc
+
+# Editor config (optional - remove if you want to share these)
+.editorconfig

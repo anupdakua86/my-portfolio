@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assets - Portfolio Resources</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: system-ui, -apple-system, sans-serif; 
+            background: #f5f5f5; 
+            padding: 2rem; 
+            color: #333;
+        }
+        h1 { margin-bottom: 1.5rem; color: #6366f1; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+        .card { 
+            background: white; 
+            padding: 1.5rem; 
+            border-radius: 8px; 
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .card h3 { margin-bottom: 0.5rem; font-size: 1.1rem; }
+        .card p { color: #666; font-size: 0.9rem; line-height: 1.5; }
+        .card a { 
+            display: inline-block; 
+            margin-top: 0.5rem; 
+            padding: 0.5rem 1rem; 
+            background: #6366f1; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>📦 Portfolio Assets</h1>
+    
+    <div class="grid">
+        <div class="card">
+            <h3>favicon.svg</h3>
+            <p>Browser tab favicon icon. Use this in your HTML head.</p>
+            <a href="favicon.svg" download>Download</a>
+        </div>
+
+        <div class="card">
+            <h3>social-icons.svg</h3>
+            <p>Social media icons (GitHub, LinkedIn, Twitter, Instagram).</p>
+            <a href="social-icons.svg" download>Download</a>
+        </div>
+
+        <div class="card">
+            <h3>project-placeholder.svg</h3>
+            <p>Placeholder icon for project cards. Replace with screenshots.</p>
+            <a href="project-placeholder.svg" download>Download</a>
+        </div>
+
+        <div class="card">
+            <h3>decorative-shapes.svg</h3>
+            <p>Background pattern elements for visual enhancement.</p>
+            <a href="decorative-shapes.svg" download>Download</a>
+        </div>
+    </div>
+
+    <style>
+        .docs { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ddd; }
+        .docs h2 { margin-bottom: 0.5rem; }
+        .docs ul { list-style: none; }
+        .docs li { 
+            padding: 0.5rem; 
+            background: white; 
+            margin-bottom: 0.5rem; 
+            border-radius: 4px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+    </style>
+
+    <div class="docs">
+        <h2>📚 Documentation</h2>
+        <ul>
+            <li><a href="../README.md">Main README - Features & Customization</a></li>
+            <li><a href="GETTING-STARTED.md">Getting Started Guide - Quick setup instructions</a></li>
+            <li><a href="DEPLOYMENT-GUIDE.md">Deployment Guide - Deploy to GitHub Pages, Netlify, etc.</a></li>
+            <li><a href="CONTACT-FORM-INTEGRATION.md">Contact Form Integration - Connect your form to services</a></li>
+        </ul>
+    </div>
+
+    <p style="margin-top: 2rem; color: #666; text-align: center;">
+        All assets are SVG format for crisp display at any size.
+    </p>
+</body>
+</html>
